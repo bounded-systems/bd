@@ -10,7 +10,8 @@ guards catch the ambiguous-id footguns the raw CLI allows.
 ## Install
 
 ```sh
-npm install @bounded-systems/bd @bounded-systems/env @bounded-systems/proc @bounded-systems/policy zod
+npx jsr add @bounded-systems/bd @bounded-systems/env @bounded-systems/proc @bounded-systems/policy
+npm install zod
 ```
 
 `zod` is a peer dependency (`^3.25 || ^4`).
