@@ -19,7 +19,7 @@ npm install zod
 ## Usage
 
 ```ts
-// Typed bd operations (create / show / list / update / close …) with
+// Typed bd operations (create / show / list / update …) with
 // schema-validated I/O, policy-gated subcommands, and short-ID guards.
 ```
 
